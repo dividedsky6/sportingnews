@@ -55,6 +55,10 @@ Never delete or change an earlier edition's folder or its entry in `editions.jso
 
 6. Commit to `main` with the message `Brief: week of <date>` and push.
 
+## App icon
+
+`assets/icons/` holds the "SN" home-screen icon (NY Irvin on orange #d4511f), the favicons and the Android icons named in `manifest.webmanifest`. Every page links them in its `<head>`.
+
 ## Preview locally
 
 Run `python3 -m http.server` in this folder and open http://localhost:8000. Opening the files directly from disk won't work, because the pages load their data with `fetch`.
