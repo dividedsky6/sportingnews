@@ -55,6 +55,13 @@ Never delete or change an earlier edition's folder or its entry in `editions.jso
 
 6. Commit to `main` with the message `Brief: week of <date>` and push.
 
+## NASCAR
+
+- `nascar/index.html`: the NASCAR section page. It lists every story in `nascar/stories.json`, newest first.
+- `nascar/stories.json`: one entry per story (slug, date, label, kind, title, headline, facts). The home page's NASCAR band shows the newest one.
+- `nascar/_template.html`: the page for one story. It renders `story.md` from its own folder.
+- To add a story: create `nascar/<slug>/`, copy `nascar/_template.html` there as `index.html` unchanged, save the text as `story.md` (H1 title, `##` sections, pipe tables, Sources at the end), and add an entry to `nascar/stories.json`. Never remove earlier stories.
+
 ## App icon
 
 `assets/icons/` holds the "SN" home-screen icon (NY Irvin on orange #d4511f), the favicons and the Android icons named in `manifest.webmanifest`. Every page links them in its `<head>`.
