@@ -7,12 +7,103 @@
     "cw_window": "Dec. 9-19",
     "ranked": 10,
     "leagues": [
-      {"name": "ACC women", "record": "148-45", "pct": 0.767, "prev": 0.813},
-      {"name": "ACC men", "record": "133-46", "pct": 0.743, "prev": 0.807},
-      {"name": "Pac-12 men", "record": "66-24", "pct": 0.733, "prev": 0.787},
-      {"name": "Mountain West men", "record": "63-29", "pct": 0.685, "prev": 0.684},
-      {"name": "Pac-12 women", "record": "51-38", "pct": 0.573, "prev": 0.566},
-      {"name": "Mountain West women", "record": "41-55", "pct": 0.427, "prev": 0.427}
-    ]
+      {
+        "name": "ACC women",
+        "record": "148-45",
+        "pct": 0.767,
+        "prev": 0.813
+      },
+      {
+        "name": "ACC men",
+        "record": "133-46",
+        "pct": 0.743,
+        "prev": 0.807
+      },
+      {
+        "name": "Pac-12 men",
+        "record": "66-24",
+        "pct": 0.733,
+        "prev": 0.787
+      },
+      {
+        "name": "Mountain West men",
+        "record": "63-29",
+        "pct": 0.685,
+        "prev": 0.684
+      },
+      {
+        "name": "Pac-12 women",
+        "record": "51-38",
+        "pct": 0.573,
+        "prev": 0.566
+      },
+      {
+        "name": "Mountain West women",
+        "record": "41-55",
+        "pct": 0.427,
+        "prev": 0.427
+      }
+    ],
+    "top25": {
+      "poll_date": "Dec. 7",
+      "men": {
+        "lead": "Houston (10-0) stays No. 1 with 57 of 60 first-place votes. Illinois, Texas, Michigan State and Kansas round out the top five.",
+        "items": [
+          {
+            "k": "Top-10 shake-up",
+            "t": "Virginia fell from 2 to 11 after losing to Kentucky, Florida from 3 to 9 after losing at home to Duke, and Louisville from 7 to 18 after losing to Texas."
+          },
+          {
+            "k": "Risers",
+            "t": "St. John's jumped 8 spots to No. 7 after beating Arizona 64-62 at the Garden. Duke climbed 7 to No. 6 with the 74-63 win at Florida."
+          },
+          {
+            "k": "Statement win",
+            "t": "Illinois beat UConn 90-68, its first win in the series since 1938. UConn is 5-3 and down to No. 20."
+          },
+          {
+            "k": "Still perfect",
+            "t": "Houston, Texas, Vanderbilt, LSU, Indiana and Pitt are the poll's unbeatens."
+          },
+          {
+            "k": "Names to know",
+            "t": "Houston's Mercy Miller scored 36. Michigan State's Jeremy Fears Jr. had his first career triple-double."
+          },
+          {
+            "k": "In and out",
+            "t": "Utah State entered at No. 25. Alabama dropped out after Miami beat it 101-68."
+          }
+        ]
+      },
+      "women": {
+        "lead": "South Carolina (11-0) holds No. 1. Michigan (9-0) and Texas (10-0) are next, with USC and Louisville rounding out the top five.",
+        "items": [
+          {
+            "k": "Texas surges",
+            "t": "The Longhorns moved up two to No. 3 after beating Louisville and winning at TCU. Madison Booker scored 53 points across the two games."
+          },
+          {
+            "k": "Close call at No. 1",
+            "t": "South Carolina survived at Duke behind Tessa Johnson's 25 points, 13 of them in the fourth quarter. Duke fell to No. 15."
+          },
+          {
+            "k": "Blowout",
+            "t": "Michigan beat Oklahoma by 35, and the Sooners dropped seven spots to No. 21."
+          },
+          {
+            "k": "Ranked on reputation",
+            "t": "UConn is No. 6 despite a 7-3 record, with three straight wins after edging Maryland late."
+          },
+          {
+            "k": "Still perfect",
+            "t": "Ten ranked teams are unbeaten: South Carolina, Michigan, Texas, LSU, Notre Dame, UCLA, Kentucky, Minnesota, Illinois and Virginia Tech."
+          },
+          {
+            "k": "This week",
+            "t": "UConn at Notre Dame and Louisville at Kentucky on Wednesday; Michigan at Maryland and Notre Dame at Vanderbilt on Friday."
+          }
+        ]
+      }
+    }
   }
 ]

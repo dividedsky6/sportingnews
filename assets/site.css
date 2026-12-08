@@ -78,6 +78,16 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;letter-spac
 .row .chg{font-size:13px;text-align:right;white-space:nowrap}
 .chg.up{color:var(--up)}.chg.down{color:var(--down)}.chg.flat{color:var(--board-dim)}
 .board .key{color:var(--board-dim);font-size:13px;margin:10px 0 0}
+.national{background:var(--soft);border-bottom:1px solid var(--rule)}
+.national h2{font-size:clamp(28px,3vw,36px);margin-bottom:6px}
+.national .lead{color:var(--muted);margin:0 0 22px}
+.t25{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.t25col h3{font-size:26px;padding-bottom:8px;border-bottom:3px solid var(--orange);margin-bottom:12px}
+.t25lead{font-size:18px;font-weight:600;margin:0 0 10px}
+.t25col ul{margin:0;padding:0;list-style:none}
+.t25col li{padding:10px 0;border-top:1px solid var(--rule);font-size:16px}
+.t25col li b{font-weight:700}
+@media(max-width:760px){.t25{grid-template-columns:minmax(0,1fr)}}
 .archive h2{font-size:clamp(28px,3vw,36px);margin-bottom:6px}
 .archive .lead{color:var(--muted);margin:0 0 18px}
 .list{border-top:2px solid var(--ink)}

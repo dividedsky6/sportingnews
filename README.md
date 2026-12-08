@@ -4,7 +4,7 @@ Weekly commissioner-level briefs on Pac-12, ACC and Mountain West men's and wome
 
 ## Layout
 
-- `index.html`: the home page. It reads `editions.json` and shows the latest edition with its six-league scoreboard, plus the full list of editions.
+- `index.html`: the home page. It reads `editions.json` and shows the latest edition with its six-league scoreboard, the national "Around the Top 25" section, and the archive of every edition.
 - `editions.json`: one entry per edition, newest first.
 - `briefs/_template.html`: the page for one edition. It renders `brief.md` from its own folder.
 - `briefs/<YYYY-MM-DD>/`: one folder per edition, holding `index.html` (a copy of the template), `brief.md` and `brief.pdf`.
@@ -32,7 +32,21 @@ Weekly commissioner-level briefs on Pac-12, ACC and Mountain West men's and wome
 }
 ```
 
+Add a `top25` object as well; the home page's "Around the Top 25" section is built from it:
+
+```json
+"top25": {
+  "poll_date": "Dec. 7",
+  "men":   {"lead": "One or two sentences on the top of the poll.", "items": [{"k": "Short label", "t": "One or two sentences."}]},
+  "women": {"lead": "...", "items": [{"k": "...", "t": "..."}]}
+}
+```
+
+Use 5-6 items per side: top-10 movement, biggest risers and fallers, notable wins and upsets, unbeatens, players to know, teams in and out, big games this week.
+
 `leagues` lists all six leagues, sorted by `pct` from highest to lowest. `prev` is the previous edition's win %, and `ranked` is the number of AP Top 25 teams across all six leagues.
+
+Never delete or change an earlier edition's folder or its entry in `editions.json`. The site is an archive: each week is added on top.
 
 6. Commit to `main` with the message `Brief: week of <date>` and push.
 

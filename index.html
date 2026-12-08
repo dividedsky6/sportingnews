@@ -12,7 +12,7 @@
 <body>
 <header class="mast band"><div class="wrap">
   <a class="brand" href="./">Conference Basketball <b>Briefs</b></a>
-  <nav><a href="#latest">Latest</a><a href="#archive">All editions</a></nav>
+  <nav><a href="#latest">Latest</a><a href="#top25">Top 25</a><a href="#archive">Archive</a></nav>
 </div></header>
 
 <main>
@@ -35,9 +35,14 @@
   </div>
 </div></section>
 
+<section class="national band" id="top25" hidden><div class="wrap">
+  <h2>Around the Top 25</h2>
+  <p class="lead" id="t25-sub">The national picture in men's and women's hoops.</p>
+  <div class="t25" id="t25"></div>
+</div></section>
 <section class="archive band" id="archive"><div class="wrap">
-  <h2>All editions</h2>
-  <p class="lead">Newest first. Each edition has a web version and a PDF.</p>
+  <h2>Archive</h2>
+  <p class="lead">Every edition stays here, newest first. Each one has a web version and a PDF.</p>
   <div class="list" id="list"><p class="empty">Loading editions…</p></div>
 </div></section>
 </main>
@@ -79,6 +84,17 @@
         <div class="pct">${pct(l.pct)}</div>
         ${chg(l.pct, l.prev)}
       </div>`).join('');
+    if (e.top25) {
+      const col = (name, d) => d ? `
+        <div class="t25col">
+          <h3>${name}</h3>
+          <p class="t25lead">${esc(d.lead)}</p>
+          <ul>${d.items.map(i => `<li><b>${esc(i.k)}.</b> ${esc(i.t)}</li>`).join('')}</ul>
+        </div>` : '';
+      document.getElementById('t25').innerHTML = col('Men', e.top25.men) + col('Women', e.top25.women);
+      document.getElementById('t25-sub').textContent = `The national picture in men's and women's hoops, from the AP poll of ${e.top25.poll_date}.`;
+      document.getElementById('top25').hidden = false;
+    }
     document.getElementById('list').innerHTML = eds.map(x => `
       <div class="item">
         <div class="d">${esc(x.label)}</div>
