@@ -1,4 +1,9 @@
-# Conference Basketball Briefs
+# Sporting News
+
+Briefs on The CW's sports properties. College basketball is the first section; football, NASCAR, PBA and others will follow.
+
+## College basketball
+
 
 Weekly commissioner-level briefs on Pac-12, ACC and Mountain West men's and women's basketball, served with GitHub Pages from the `main` branch, root folder.
 

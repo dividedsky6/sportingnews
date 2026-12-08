@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Conference Basketball Briefs</title>
+<title>Sporting News</title>
 <meta name="description" content="Weekly commissioner-level briefs on Pac-12, ACC and Mountain West men's and women's basketball, with every game on The CW.">
 <link rel="preload" href="assets/fonts/ny-irvin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/acaslonpro-regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -11,14 +11,14 @@
 </head>
 <body>
 <header class="mast band"><div class="wrap">
-  <a class="brand" href="./">Conference Basketball <b>Briefs</b></a>
+  <a class="brand" href="./">Sporting <b>News</b></a>
   <nav><a href="#latest">Latest</a><a href="#top25">Top 25</a><a href="#archive">Archive</a></nav>
 </div></header>
 
 <main>
 <section class="hero band" id="latest"><div class="wrap">
   <div>
-    <p class="kicker" id="kicker">Latest brief</p>
+    <p class="kicker" id="kicker">College basketball · Latest brief</p>
     <h1 id="headline">Loading the latest brief…</h1>
     <p class="dek">Pac-12, ACC and Mountain West, men's and women's: records, polls, trends, a note on every team, and every game on The CW. Published every Monday.</p>
     <div class="actions">
@@ -66,7 +66,7 @@
   const render = eds => {
     if (!eds.length) { document.getElementById('list').innerHTML = '<p class="empty">No editions yet.</p>'; return; }
     const e = eds[0], base = `briefs/${e.date}/`;
-    document.getElementById('kicker').textContent = `Latest brief · ${e.label}`;
+    document.getElementById('kicker').textContent = `College basketball · Latest brief · ${e.label}`;
     document.getElementById('headline').textContent = e.headline;
     document.getElementById('read').href = base;
     document.getElementById('pdf').href = base + 'brief.pdf';

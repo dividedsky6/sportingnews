@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Basketball Brief</title>
+<title>College basketball brief · Sporting News</title>
 <link rel="preload" href="../../assets/fonts/ny-irvin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/acaslonpro-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/site.css">
 </head>
 <body>
 <header class="mast band"><div class="wrap">
-  <a class="brand" href="../../">Conference Basketball <b>Briefs</b></a>
+  <a class="brand" href="../../">Sporting <b>News</b></a>
   <nav><a href="../../#archive">All editions</a></nav>
 </div></header>
 
@@ -46,7 +46,7 @@
       if (h1) {
         const m = h1.textContent.match(/\(week of ([^)]+)\)/i);
         document.getElementById('title').textContent = m ? `Week of ${m[1]}` : h1.textContent;
-        document.title = m ? `Brief, week of ${m[1]}` : h1.textContent;
+        document.title = m ? `College basketball brief, week of ${m[1]} · Sporting News` : h1.textContent;
       }
       doc.querySelectorAll('table').forEach(t => {
         const w = document.createElement('div'); w.className = 'scroll';
