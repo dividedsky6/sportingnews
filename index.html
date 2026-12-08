@@ -19,7 +19,7 @@
 <body>
 <header class="mast band"><div class="wrap">
   <a class="brand" href="./">Sporting <b>News</b></a>
-  <nav><a href="#latest">Hoops</a><a href="#top25">Top 25</a><a href="#nascar">NASCAR</a><a href="#archive">Archive</a></nav>
+  <nav class="tabs" aria-label="Sports"><a aria-current="page" href="./"><span class="ti">🏀</span>Basketball</a><a href="./nascar/"><span class="ti">🏁</span>NASCAR</a></nav>
 </div></header>
 
 <main>
@@ -46,18 +46,6 @@
   <h2>Around the Top 25</h2>
   <p class="lead" id="t25-sub">The national picture in men's and women's hoops.</p>
   <div class="t25" id="t25"></div>
-</div></section>
-<section class="motor band" id="nascar" hidden><div class="wrap">
-  <div>
-    <p class="kicker" id="n-kicker">NASCAR · O'Reilly Auto Parts Series</p>
-    <h2 id="n-title"></h2>
-    <p class="dek" id="n-dek"></p>
-    <div class="actions">
-      <a class="btn solid" id="n-read" href="nascar/">Read the preview</a>
-      <a class="btn" href="nascar/">All NASCAR</a>
-    </div>
-  </div>
-  <div class="facts" id="n-facts"></div>
 </div></section>
 <section class="archive band" id="archive"><div class="wrap">
   <h2>Archive</h2>
@@ -121,20 +109,6 @@
         <div class="l"><a href="briefs/${esc(x.date)}/">Read</a><a href="briefs/${esc(x.date)}/brief.pdf">PDF</a></div>
       </div>`).join('');
   };
-  fetch('nascar/stories.json', {cache: 'no-cache'})
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(s => {
-      if (!s.length) return;
-      const n = s.sort((a, b) => b.date.localeCompare(a.date))[0];
-      document.getElementById('n-kicker').textContent = `NASCAR · O'Reilly Auto Parts Series · ${n.kind}`;
-      document.getElementById('n-title').textContent = n.title;
-      document.getElementById('n-dek').textContent = n.headline;
-      document.getElementById('n-read').href = `nascar/${n.slug}/`;
-      document.getElementById('n-read').textContent = n.kind === 'Season preview' ? 'Read the preview' : 'Read the update';
-      document.getElementById('n-facts').innerHTML = (n.facts || []).map(([v, t]) => `<div><strong class="num">${esc(v)}</strong>${esc(t)}</div>`).join('');
-      document.getElementById('nascar').hidden = false;
-    })
-    .catch(() => {});
   fetch('editions.json', {cache: 'no-cache'})
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(eds => render(eds.sort((a, b) => b.date.localeCompare(a.date))))

@@ -19,20 +19,24 @@
 <body>
 <header class="mast band"><div class="wrap">
   <a class="brand" href="../">Sporting <b>News</b></a>
-  <nav><a href="../">Home</a><a href="#stories">Stories</a></nav>
+  <nav class="tabs" aria-label="Sports"><a href="../"><span class="ti">🏀</span>Basketball</a><a aria-current="page" href="../nascar/"><span class="ti">🏁</span>NASCAR</a></nav>
 </div></header>
 <main>
-<section class="ed-head band"><div class="wrap">
+<section class="motor band" id="nascar"><div class="wrap">
   <div>
-    <a class="back" href="../">← Home</a>
-    <h1>NASCAR</h1>
-    <p class="sub2">O'Reilly Auto Parts Series on The CW</p>
-    <p class="meta">Season previews now; a running update during the season starting in January.</p>
+    <p class="kicker" id="n-kicker">NASCAR · O'Reilly Auto Parts Series</p>
+    <h1 id="n-title">NASCAR</h1>
+    <p class="dek" id="n-dek"></p>
+    <div class="actions">
+      <a class="btn solid" id="n-read" href="./">Read</a>
+      <a class="btn" href="#stories">All stories</a>
+    </div>
   </div>
+  <div class="facts" id="n-facts"></div>
 </div></section>
 <section class="archive band" id="stories"><div class="wrap">
-  <h2>Stories</h2>
-  <p class="lead">Newest first.</p>
+  <h2>All stories</h2>
+  <p class="lead">Newest first. Weekly updates start in January.</p>
   <div class="list" id="list"><p class="empty">Loading…</p></div>
 </div></section>
 </main>
@@ -43,6 +47,19 @@
 <script>
 {
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  fetch('stories.json', {cache: 'no-cache'})
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(s => {
+      if (!s.length) return;
+      const n = s.sort((a, b) => b.date.localeCompare(a.date))[0];
+      document.getElementById('n-kicker').textContent = `NASCAR · O'Reilly Auto Parts Series · ${n.kind}`;
+      document.getElementById('n-title').textContent = n.title;
+      document.getElementById('n-dek').textContent = n.headline;
+      document.getElementById('n-read').href = `${n.slug}/`;
+      document.getElementById('n-read').textContent = n.kind === 'Season preview' ? 'Read the preview' : 'Read the update';
+      document.getElementById('n-facts').innerHTML = (n.facts || []).map(([v, t]) => `<div><strong class="num">${esc(v)}</strong>${esc(t)}</div>`).join('');
+    })
+    .catch(() => {});
   fetch('stories.json', {cache: 'no-cache'})
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(s => {
