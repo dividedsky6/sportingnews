@@ -21,7 +21,7 @@ The CW has 10 games from these leagues from Dec. 9 to Dec. 19: 8 men's and 2 wom
 | Fri, Dec. 11 | 8:00 p.m. | Wyoming at Colorado State (M) | MW vs. Pac-12 | Border War. Wyoming (8-2) has won three straight; Colorado State (6-4) lost its last game. |
 | Sat, Dec. 12 | 1:30 p.m. | Minnesota at SMU (M) | ACC | SMU (8-2) has won two straight since the 34-point loss to Utah State. |
 | Sat, Dec. 12 | 3:45 p.m. | UNLV vs. Washington State (M), Henderson, Nev. | MW vs. Pac-12 | Two struggling teams: UNLV lost by 25 at San Diego State; Washington State has lost three straight. |
-| Sat, Dec. 12 | 10:00 p.m. | Winthrop at Utah State (M) | Pac-12 | First national TV game for the Pac-12's only ranked team, three days after it plays at BYU. |
+| Sat, Dec. 12 | 10:00 p.m. | Winthrop at Utah State (M) | Pac-12 | The Pac-12's only ranked team is back on The CW a week after beating Montana here on Dec. 5, and three days after it plays at BYU. |
 | Sun, Dec. 13 | 12:00 p.m. | Western Carolina at Virginia (M) | ACC | No. 11 Virginia after its 15-point collapse against Kentucky. |
 | Sun, Dec. 13 | 2:00 p.m. | Miami at Louisville (W) | ACC | No. 5 Louisville (12-1) hosts Miami (10-1, 4 straight wins). It is the best CW game in the window. |
 | Sun, Dec. 13 | 4:00 p.m. | Oregon at Oregon State (W) | Pac-12 | The rivalry. Oregon State (6-4) has won two straight; Oregon just lost to No. 10 UCLA. |
