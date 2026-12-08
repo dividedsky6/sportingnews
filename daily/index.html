@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily · Sporting News</title>
+<meta name="description" content="Pre-game notes for every college basketball game on The CW, posted the day before tip-off.">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon-64.png">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Sporting News">
+<meta name="application-name" content="Sporting News">
+<meta name="theme-color" content="#d4511f">
+<link rel="preload" href="../assets/fonts/ny-irvin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/acaslonpro-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="mast band"><div class="wrap">
+  <a class="brand" href="../">Sporting <b>News</b></a>
+  <nav class="tabs" aria-label="Sports"><a href="../"><span class="ti">🏀</span>Basketball</a><a href="../nascar/"><span class="ti">🏁</span>NASCAR</a><a aria-current="page" href="../daily/"><span class="ti">📋</span>Daily</a></nav>
+</div></header>
+<main>
+<section class="motor band" id="daily"><div class="wrap">
+  <div>
+    <p class="kicker" id="d-kicker">Daily · CW pre-game notes</p>
+    <h1 id="d-title">Loading the latest notes…</h1>
+    <p class="dek" id="d-dek"></p>
+    <div class="actions">
+      <a class="btn solid" id="d-read" href="./">Read the notes</a>
+      <a class="btn" href="#days">All days</a>
+    </div>
+  </div>
+  <div class="facts" id="d-facts"></div>
+</div></section>
+<section class="archive band" id="days"><div class="wrap">
+  <h2>All days</h2>
+  <p class="lead">Notes for every college basketball game on The CW, posted the day before. Newest first.</p>
+  <div class="list" id="list"><p class="empty">Loading…</p></div>
+</div></section>
+</main>
+<footer class="foot band"><div class="wrap">
+  <span>From official athletics sites, AP recaps and polls, and The CW schedule. Sources are listed in each day's notes.</span>
+  <span>Times are Eastern. Central = ET minus one hour.</span>
+</div></footer>
+<script>
+{
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  fetch('notes.json', {cache: 'no-cache'})
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(s => {
+      s.sort((a, b) => b.date.localeCompare(a.date));
+      if (!s.length) { document.getElementById('list').innerHTML = '<p class="empty">No notes yet.</p>'; return; }
+      const n = s[0];
+      document.getElementById('d-kicker').textContent = `Daily · CW pre-game notes · ${n.label}`;
+      document.getElementById('d-title').textContent = n.title;
+      document.getElementById('d-dek').textContent = n.headline;
+      document.getElementById('d-read').href = `${n.date}/`;
+      document.getElementById('d-facts').innerHTML = (n.facts || []).map(([v, t]) => `<div><strong class="num">${esc(v)}</strong>${esc(t)}</div>`).join('');
+      document.getElementById('list').innerHTML = s.map(x => `
+        <div class="item">
+          <div class="d">${esc(x.label)}</div>
+          <div class="h"><a href="${esc(x.date)}/">${esc(x.title)}</a><br><span class="sm">${esc(x.headline)}</span></div>
+          <div class="l"><a href="${esc(x.date)}/">Read</a></div>
+        </div>`).join('');
+    })
+    .catch(() => {
+      document.getElementById('d-title').textContent = 'The notes could not be loaded.';
+      document.getElementById('list').innerHTML = '<p class="empty">Could not load notes.json. Refresh to try again.</p>';
+    });
+}
+</script>
+</body>
+</html>

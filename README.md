@@ -10,7 +10,7 @@ Weekly commissioner-level briefs on Pac-12, ACC and Mountain West men's and wome
 ## Layout
 
 - `index.html`: the Basketball tab (the home page). It reads `editions.json` and shows the latest edition with its six-league scoreboard, the national "Around the Top 25" section, and the archive of every edition.
-- Every page has the Basketball / NASCAR tab bar in its header (fixed to the bottom of the screen on phones). A new sport gets its own folder, its own tab page and a link in that tab bar.
+- Every page has the Basketball / NASCAR / Daily tab bar in its header (fixed to the bottom of the screen on phones). A new sport gets its own folder, its own tab page and a link in that tab bar.
 - `editions.json`: one entry per edition, newest first.
 - `briefs/_template.html`: the page for one edition. It renders `brief.md` from its own folder.
 - `briefs/<YYYY-MM-DD>/`: one folder per edition, holding `index.html` (a copy of the template), `brief.md` and `brief.pdf`.
@@ -62,6 +62,13 @@ Never delete or change an earlier edition's folder or its entry in `editions.jso
 - `nascar/stories.json`: one entry per story (slug, date, label, kind, title, headline, facts). The NASCAR tab's top band shows the newest one.
 - `nascar/_template.html`: the page for one story. It renders `story.md` from its own folder.
 - To add a story: create `nascar/<slug>/`, copy `nascar/_template.html` there as `index.html` unchanged, save the text as `story.md` (H1 title, `##` sections, pipe tables, Sources at the end), and add an entry to `nascar/stories.json`. Never remove earlier stories.
+
+## Daily
+
+- `daily/index.html`: the Daily tab. It features the newest day's CW pre-game notes and lists every day in `daily/notes.json`, newest first.
+- `daily/notes.json`: one entry per game day (date, label, title, headline, facts). `date` is the game day, `YYYY-MM-DD`.
+- `daily/_template.html`: the page for one day. It renders `notes.md` from its own folder.
+- To add a day: create `daily/<YYYY-MM-DD>/` (the game date), copy `daily/_template.html` there as `index.html` unchanged, save the notes as `notes.md` (H1 `# CW Pre-Game Notes — <Weekday, Mon. D, YYYY>`, a one-line summary, `## Corrections to the weekly brief`, one `##` section per game in tip-time order, `## Sources` at the end), and add a new first entry to `daily/notes.json`. Commit to `main` with the message `Daily: <date>`. Never remove earlier days.
 
 ## App icon
 
