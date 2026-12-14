@@ -1,5 +1,112 @@
 [
   {
+    "date": "2026-12-14",
+    "label": "Week of Dec. 14, 2026",
+    "headline": "No. 18 Utah State jumped seven spots and the Pac-12 men passed the ACC men, who lost two ranked teams and have three left.",
+    "cw_games": 3,
+    "cw_window": "Dec. 14-27",
+    "ranked": 8,
+    "leagues": [
+      {
+        "name": "ACC women",
+        "record": "165-52",
+        "pct": 0.76,
+        "prev": 0.767
+      },
+      {
+        "name": "Pac-12 men",
+        "record": "78-27",
+        "pct": 0.743,
+        "prev": 0.733
+      },
+      {
+        "name": "ACC men",
+        "record": "151-53",
+        "pct": 0.74,
+        "prev": 0.743
+      },
+      {
+        "name": "Mountain West men",
+        "record": "72-32",
+        "pct": 0.692,
+        "prev": 0.685
+      },
+      {
+        "name": "Pac-12 women",
+        "record": "55-38",
+        "pct": 0.591,
+        "prev": 0.573
+      },
+      {
+        "name": "Mountain West women",
+        "record": "48-59",
+        "pct": 0.449,
+        "prev": 0.427
+      }
+    ],
+    "top25": {
+      "poll_date": "Dec. 14",
+      "men": {
+        "lead": "No. 1 Illinois (10-1) took the top spot with 49 of 60 first-place votes, its first time at No. 1 since 2004-05; No. 2 Texas, No. 3 Houston, No. 4 Michigan State and No. 5 LSU round out the top five.",
+        "items": [
+          {
+            "k": "Upset of the week",
+            "t": "No. 5 LSU won 76-63 at then-No. 1 Houston on Sunday, shooting 73% in the second half. The Tigers jumped nine spots to No. 5, their highest ranking since 2006-07."
+          },
+          {
+            "k": "Top-10 movement",
+            "t": "No. 12 Kansas fell seven after losing 84-77 to No. 16 UConn, and No. 14 St. John's fell seven after losing 90-83 to Alabama. No. 9 UCLA and No. 10 Virginia moved in."
+          },
+          {
+            "k": "Risers and fallers",
+            "t": "No. 15 USC (+7) beat then-No. 8 Texas Tech 69-63, and No. 18 Utah State (+7) won at then-No. 19 BYU. No. 17 Texas Tech (-9) and No. 25 Tennessee (-8, routed 90-63 by Purdue) slid furthest."
+          },
+          {
+            "k": "Still perfect",
+            "t": "No. 2 Texas (11-0, beat then-No. 16 Miami 85-80 in OT), No. 5 LSU (11-0), No. 8 Vanderbilt (11-0) and No. 13 Indiana (12-0)."
+          },
+          {
+            "k": "In and out",
+            "t": "No. 22 West Virginia (beat Pitt 93-59) and No. 23 Texas A&M (beat Florida State 95-90) entered; Louisville and Pitt dropped out. No. 1 Illinois' Andrej Stojakovic (22.7 ppg) missed a game with a bruised sternum and his return is uncertain."
+          },
+          {
+            "k": "Big games this week",
+            "t": "No. 16 UConn vs. No. 10 Virginia at Madison Square Garden (Dec. 20) is the only ranked-vs-ranked game; Gonzaga plays No. 4 Michigan State (Dec. 19, CBS)."
+          }
+        ]
+      },
+      "women": {
+        "lead": "No. 1 South Carolina (12-0) got all 32 first-place votes; No. 2 Michigan, No. 3 Texas, No. 4 USC and No. 5 Notre Dame make up the top five.",
+        "items": [
+          {
+            "k": "Statement wins",
+            "t": "No. 5 Notre Dame came back from 11 down at halftime to beat then-No. 6 UConn 74-70, hitting 7 of 7 threes in the third quarter. No. 6 Kentucky beat then-No. 5 Louisville 66-65 on Diana Collins' layup with 4 seconds left."
+          },
+          {
+            "k": "Risers and fallers",
+            "t": "No. 6 Kentucky (+5) is 12-0 for the first time in program history. No. 11 UConn (-5) is at its lowest ranking since February 2024; all four of its losses are to top-10 teams. No. 9 Louisville fell four."
+          },
+          {
+            "k": "Still perfect",
+            "t": "11 ranked teams are unbeaten, including No. 5 Notre Dame (11-0) and No. 21 Virginia Tech (12-0) from the ACC and No. 25 Arizona State (13-0)."
+          },
+          {
+            "k": "Names to know",
+            "t": "No. 5 Notre Dame's Hannah Hidalgo leads the nation at 27.0 points and had 25 against then-No. 6 UConn; Jenica Lewis added a career-high 22 off the bench. No. 11 UConn's Sarah Strong scored 28 in the loss."
+          },
+          {
+            "k": "In and out",
+            "t": "No. 25 Arizona State entered the poll, its first ranking since 2020; Nebraska dropped out but leads the others receiving votes (51)."
+          },
+          {
+            "k": "Big games this week",
+            "t": "The Players Era showcase in Las Vegas (Dec. 19-20, ESPN) pairs No. 1 South Carolina, No. 3 Texas, No. 4 USC, No. 5 Notre Dame, No. 10 UCLA and No. 16 Duke, with No. 5 Notre Dame vs. No. 1 South Carolina on Dec. 20. No. 11 UConn plays No. 7 LSU in Nashville the same day (ABC)."
+          }
+        ]
+      }
+    }
+  },
+  {
     "date": "2026-12-07",
     "label": "Week of Dec. 7, 2026",
     "headline": "No. 25 Utah State gives the Pac-12 men their first ranked team, while the ACC loses both SEC Challenges.",
